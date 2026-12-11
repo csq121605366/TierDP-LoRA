@@ -1,0 +1,53 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 33/148 [00:00<00:00, 327.55it/s]Loading weights:  45%|████▍     | 66/148 [00:00<00:00, 224.49it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 526.45it/s]
+C:\Users\CSQ\Documents\science\TierDP-LoRA\.venv\Lib\site-packages\peft\tuners\lora\layer.py:2941: UserWarning: fan_in_fan_out is set to False but the target module is `Conv1D`. Setting fan_in_fan_out to True.
+  warnings.warn(
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+  step    0 loss 4.7924 clip 0.00 |g| 0.424
+  step  100 loss 4.4913 clip 0.08 |g| 0.573
+  step  200 loss 4.2142 clip 0.00 |g| 0.517
+  step  300 loss 4.3053 clip 0.00 |g| 0.538
+  step  400 loss 4.3432 clip 0.00 |g| 0.501
+  step  500 loss 4.2246 clip 0.21 |g| 0.650
+  step  600 loss 4.8132 clip 0.00 |g| 0.755
+  step  700 loss 4.2402 clip 0.25 |g| 0.650
+  step  800 loss 4.3261 clip 0.14 |g| 0.786
+  step  900 loss 4.0449 clip 0.11 |g| 0.665
+  step 1000 loss 4.0859 clip 0.40 |g| 0.918
+  step 1100 loss 4.3776 clip 0.50 |g| 0.999
+  step 1199 loss 4.0471 clip 0.25 |g| 0.789
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.

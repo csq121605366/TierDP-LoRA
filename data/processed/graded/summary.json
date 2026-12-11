@@ -1,0 +1,22 @@
+[
+  {
+    "offset": 0,
+    "centroid_cosine": 0.9121607710697088,
+    "centroid_distance": 0.4191401410752522
+  },
+  {
+    "offset": 300,
+    "centroid_cosine": 0.9059663733737798,
+    "centroid_distance": 0.43366721486923626
+  },
+  {
+    "offset": 900,
+    "centroid_cosine": 0.8785707879309607,
+    "centroid_distance": 0.492806680289623
+  },
+  {
+    "offset": 1800,
+    "centroid_cosine": 0.7518124687532627,
+    "centroid_distance": 0.7045389006247097
+  }
+]
